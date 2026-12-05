@@ -1,4 +1,4 @@
- 💻 C# Practice & Exercises
+💻 C# Practice & Exercises
 Learning C# • Building Logic • Improving Every Day
 A collection of C# exercises and practical examples covering programming fundamentals, OOP, and Windows Forms.
 🚀 What I'm Learning
@@ -39,3 +39,4 @@ Sisay Abebayew
 Computer Science Student | C# Learner
 
 ⭐ If you find this repository useful, feel free to explore the exercises!
+ 
