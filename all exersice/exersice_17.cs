@@ -13,6 +13,6 @@ int DigitsSum(int number)
     return sum;
 }
 
-Console.WriteLine(DigitsSum(5034));
+Console.WriteLine(DigitsSum(123456));
 Console.WriteLine(DigitsSum(904860));
- //ad dinput nu
+ //add input nu

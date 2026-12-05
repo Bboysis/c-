@@ -24,7 +24,7 @@ Console.Write("Enter the first number: ");
 int a = int.Parse(Console.ReadLine()); 
 Console.Write("Enter the second number: "); 
 int b = int.Parse(Console.ReadLine()); 
-Program3 p = new Program3(a, b); 
-Console.WriteLine(p.checkIf5()); 
+Program3 pointer = new Program3(a, b); 
+Console.WriteLine(pointer.checkIf5()); 
 } 
 }

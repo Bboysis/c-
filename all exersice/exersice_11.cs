@@ -1,6 +1,6 @@
  using System;
 
-Console.Write("Please enter the number of lines: ");
+Console.Write("enter the number of lines: ");
 int n = int.Parse(Console.ReadLine()!);
 
 for (int i = 1; i <= n; i++)

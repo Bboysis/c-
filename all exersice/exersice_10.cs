@@ -3,7 +3,7 @@ using System;
 Console.Write("Enter a positive number: ");
 int num = int.Parse(Console.ReadLine()!);
 //esketeseten kutr dres 2 add madreg 
-int start = 0;
+int start = 10;
 
 while (start < num)
 {

@@ -2,7 +2,7 @@
 
 class Human
 {
-    public string FirstName { get; set; } = "";
+    public string FirstName { get; set; } = "";// proprty nachew read and write
     public string LastName { get; set; } = "";
 
     public Human() { }
@@ -48,7 +48,7 @@ class TestHuman
 {
     static void Main()
     {
-        HumanStudent student = new HumanStudent("yonas", "senay", 85);
+        HumanStudent student = new HumanStudent("yonas", "senay", 91);
         HumanWorker worker = new HumanWorker("sarim", "Tesfaye", 8000, 160);
 
         Console.WriteLine("Student: " + student.FirstName + " " + student.LastName + ", mark: " + student.Mark);

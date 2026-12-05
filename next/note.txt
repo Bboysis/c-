@@ -1,0 +1,52 @@
+class
+A blueprint for making objects.  
+
+private
+Only the same class can use it. Used for fields, to protect the data.
+
+public
+Everyone can use it. Used for constructors and methods so Main can call them.
+
+this
+Means "this object". this.length = length; puts the parameter value into the object's own field.
+
+public void
+public means everyone can call the method, and void means it does something but gives back no value.
+
+parse
+Turns text into a number. int.Parse("25") gives the number 25. Needed because ReadLine() always returns text.
+
+ShowData, PrintData, checkIf5
+These are only method names that we chose:
+
+• ShowData() and PrintData() print the object's information.
+• checkIf5() checks a condition and returns true or false.
+
+constructor
+A special method with the class name and no return type. It runs when you write new and sets the starting values. House(10, 5) sets length and width.
+
+
+static
+Belongs to the class, not to one object, and is shared by all objects. static int count is one counter for every student.
+
+encapsulation
+Private fields plus public methods or properties. The data is hidden and can only be changed in a controlled way.
+
+int count
+A whole-number variable that counts something. In Exercise 10 it is static, so every new Student adds 1 and we know how many were created.
+
+get and set
+Parts of a property. get reads the private field and set changes it:
+public string Name { get; set; }
+
+: (colon)
+In a class line it means "inherits from": class Student : Human. In a constructor, : base(...) calls the parent constructor and : this(...) calls another constructor in the same class.
+
+abstract class
+A class you cannot create with new. It is only a parent for other classes.
+
+abstract method
+A method with no body, only a name, like getPercentage(). Every child class must write its own version.
+
+inheritance
+A child class gets the parent's members. Student : Human means Student already has FirstName and LastName without rewriting them.

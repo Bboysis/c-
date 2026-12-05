@@ -87,7 +87,7 @@ class TestStaff
     {
         StaffEmployee[] employees =
         {
-            new StaffManager("Sara Tesfaye", 30000, 5000),
+            new StaffManager("sisay Tesfaye", 30000, 5000),
             new StaffProgrammer("Abebe Kebede", 15000, 10, 200)
         };
 

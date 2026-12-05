@@ -58,7 +58,6 @@ s1.DisplayInfo();
 s2.DisplayInfo(); 
 s3.DisplayInfo(); 
 s4.DisplayInfo(); 
-Console.WriteLine("Number of Student objects created: " + 
-Student.Count); 
+Console.WriteLine("Number of Student objects created: " + Student.Count); 
 } 
 }

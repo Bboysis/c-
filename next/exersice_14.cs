@@ -1,6 +1,6 @@
 using System; 
 abstract class BankAccount 
-{ 
+{ //print
 private string accountNumber; 
 private double balance; 
 public BankAccount(string accountNumber, double balance) 

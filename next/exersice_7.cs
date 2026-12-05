@@ -26,12 +26,9 @@ double l = double.Parse(Console.ReadLine());
 Console.Write("Enter the width of the rectangle: "); 
 double w = double.Parse(Console.ReadLine()); 
 Program7 rect = new Program7(l, w); 
-Console.WriteLine(new string('*', 70)); 
-Console.WriteLine("The length of the rectangle is: " + 
-rect.getLength()); 
-Console.WriteLine("The width of the rectangle is: " + 
-rect.getWidth()); 
-Console.WriteLine("The area of the rectangle is: " + 
-rect.caculateArea()); 
+Console.WriteLine(new string('*', 45)); 
+Console.WriteLine("The length of the rectangle is: " + rect.getLength()); 
+Console.WriteLine("The width of the rectangle is: " + rect.getWidth()); 
+Console.WriteLine("The area of the rectangle is: " + rect.caculateArea()); 
 } 
 }

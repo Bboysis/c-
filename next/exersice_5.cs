@@ -1,7 +1,7 @@
 using System; 
 class Program5 
 { 
-private int number1; 
+private int number1;//acces modifire same class 
 private int number2; 
 private int number3; 
 //first number mestet alebacheww secind + third nu sidemeru
