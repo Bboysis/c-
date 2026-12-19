@@ -1,0 +1,8 @@
+Question: What can catch (Exception e) catch, and what is wrong with using it?
+   answer
+It catches almost every exception because all standard C# exceptions inherit from the Exception class.
+Examples:
+FormatException
+IndexOutOfRangeException
+OverflowException
+NullReferenceException

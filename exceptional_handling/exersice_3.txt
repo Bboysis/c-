@@ -1,0 +1,17 @@
+Question: Which catch block order is correct, A or B?
+Explanation:
+A: Correct because the specific exception comes first, followed by the general exception.
+B: Incorrect because catch (Exception ex) catches everything, including Exception1. The second catch can never execute.
+Example of correct order:
+try
+{
+    // Code that may cause an exception
+}
+catch (Exception1 ex)
+{
+    Console.WriteLine("Specific exception");
+}
+catch (Exception ex)
+{
+    Console.WriteLine("General exception");
+}

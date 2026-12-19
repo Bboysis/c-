@@ -1,0 +1,15 @@
+Question: Is it legal to use a try block with only a finally block and no catch block?
+Explanation:
+Yes, it is legal in C#.
+try: Contains code that might cause an exception.
+finally: Always executes, whether an exception occurs or not.
+catch: Handles exceptions, but it is optional when using finally.
+exmple
+try
+{
+    Console.WriteLine("Working");
+}
+finally
+{
+    Console.WriteLine("Always runs");
+}
